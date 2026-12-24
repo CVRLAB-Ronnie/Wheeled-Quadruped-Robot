@@ -16,17 +16,17 @@ The following videos demonstrate the legged and wheeled locomotion capabilities 
 
 ### Legged Locomotion
 
-- **[Walking without self-balancing and path correction](videos/Walking without self-balancing and path correction.mp4)**
+- **[Walking without self-balancing and path correction](videos/Walking%20without%20self-balancing%20and%20path%20correction.mp4)**
 
   This experiment serves as a baseline for evaluating the stability and path deviation of the robot during legged locomotion without self-balancing and path correction.
 
-- **[Walking with self-balancing and path correction](videos/Walking with self-balancing and path correction.mp4)**
+- **[Walking with self-balancing and path correction](videos/Walking%20with%20self-balancing%20and%20path%20correction.mp4)**
 
   This experiment demonstrates the use of self-balancing and path correction to maintain body stability and the intended walking direction.
 
 ### Wheeled Locomotion
 
-- **[Wheeled locomotion with fuzzy control](videos/Wheeled locomotion with fuzzy control.mp4)**
+- **[Wheeled locomotion with fuzzy control](videos/Wheeled%20locomotion%20with%20fuzzy%20control.mp4)**
 
   This experiment demonstrates fuzzy control for path correction by adjusting the speeds of the left and right wheels during wheeled locomotion.
 
