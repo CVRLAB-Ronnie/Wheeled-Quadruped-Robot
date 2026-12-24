@@ -10,6 +10,26 @@ This project focuses on a four-legged robotic platform equipped with wheels at t
 
 The robot features four articulated legs, each equipped with a wheel, providing a total of **16 degrees of freedom (12 leg joints and 4 wheel joints)**.
 
+## Physical Robot Experiments
+
+The following videos demonstrate the legged and wheeled locomotion capabilities of the physical robot.
+
+### Legged Locomotion
+
+- **[Walking without self-balancing and path correction](videos/Walking without self-balancing and path correction.mp4)**
+
+  This experiment serves as a baseline for evaluating the stability and path deviation of the robot during legged locomotion without self-balancing and path correction.
+
+- **[Walking with self-balancing and path correction](videos/Walking with self-balancing and path correction.mp4)**
+
+  This experiment demonstrates the use of self-balancing and path correction to maintain body stability and the intended walking direction.
+
+### Wheeled Locomotion
+
+- **[Wheeled locomotion with fuzzy control](videos/Wheeled locomotion with fuzzy control.mp4)**
+
+  This experiment demonstrates fuzzy control for path correction by adjusting the speeds of the left and right wheels during wheeled locomotion.
+
 ## Repository Contents
 
 The following ROS 2 package is currently available:
